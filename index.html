@@ -238,7 +238,8 @@ body{margin:0;}
 @media print{ .theme-toggle{display:none !important;} }
 
 /* ---------- Hub: report cards ---------- */
-.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),560px));gap:20px;}
+.rgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+@media (max-width:900px){ .rgrid{grid-template-columns:minmax(0,1fr);} }
 .rcard{position:relative;display:flex;flex-direction:column;border:1px solid var(--border-subtle);border-radius:12px;padding:28px;background:var(--surface);box-shadow:var(--shadow-card);text-decoration:none;color:inherit;transition:border-color .15s,box-shadow .15s,transform .15s;}
 .rcard:hover{border-color:var(--brand-border);box-shadow:var(--glow-brand);transform:translateY(-2px);}
 .rcard .top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;}
@@ -269,7 +270,11 @@ body{margin:0;}
     <h1>Kristin Wyman Insurance Agency</h1>
     <div class="who">Prepared for <b>Kristin Wyman</b><br>Harrisonville, MO<br>Home Campaigns</div>
     <nav aria-label="Reports">
-      <a href="#r1"><span class="ix">01</span>Home Campaign Review</a>
+      <a href="#r1"><span class="ix">01</span>Campaign Overview</a>
+      <a href="#r2"><span class="ix">02</span>Home (MO) Campaign</a>
+      <a href="#r3"><span class="ix">03</span>Home (KS) Campaign</a>
+      <a href="#r4"><span class="ix">04</span>Inbound Calls</a>
+      <a href="#r5"><span class="ix">05</span>Home Campaign Review (Nov 11)</a>
     </nav>
     <div class="foot">GOAL Performance Marketing<br>All conversion metrics calculated based on Leads, not Clicks.</div>
   </aside>
@@ -277,8 +282,8 @@ body{margin:0;}
   <main class="main">
 
     <div class="strip">
-      <div class="f"><span class="l">Latest review</span><span class="v">November 11, 2026</span></div>
-      <div class="f"><span class="l">Reports</span><span class="v">1</span></div>
+      <div class="f"><span class="l">Latest review</span><span class="v">December 4, 2026</span></div>
+      <div class="f"><span class="l">Reports</span><span class="v">5</span></div>
       <div class="f"><span class="l">Lines</span><span class="v">Home</span></div>
       <span class="badge">MO &amp; KS Home</span>
     </div>
@@ -286,8 +291,60 @@ body{margin:0;}
     <section class="block" style="margin-bottom:0;">
       <div class="bhead"><span class="ix">01</span><div><h2>Reports</h2><p>Open a report to view results. Each report prints to PDF.</p></div></div>
       <div class="rgrid">
-        <a class="rcard" id="r1" href="reports/home-campaign-performance-review.html">
+        <a class="rcard" id="r1" href="reports/campaign-overview-last-90-days.html">
           <div class="top"><span class="ix">01</span><span class="tag blue" style="margin-top:0;">Current</span></div>
+          <h3>Campaign Overview</h3>
+          <div class="per">MO &amp; KS Home · Last 90 days · Sept 6 to Dec 4, 2026</div>
+          <div class="stats">
+            <div class="s"><div class="n">151</div><div class="l">Leads</div></div>
+            <div class="s"><div class="n">40.4%</div><div class="l">Contact rate</div></div>
+            <div class="s"><div class="n">37.1%</div><div class="l">Quote rate</div></div>
+            <div class="s hl"><div class="n">$200</div><div class="l">CPA</div></div>
+          </div>
+          <div class="pills"><span>Key metrics</span><span>Performance by campaign</span><span>Conversion funnel</span><span>Recommendations</span></div>
+          <div class="open">Open report &rarr;</div>
+        </a>
+        <a class="rcard" id="r2" href="reports/mo-home-campaign-last-60-days.html">
+          <div class="top"><span class="ix">02</span><span class="tag blue" style="margin-top:0;">Current</span></div>
+          <h3>Home (MO) Campaign</h3>
+          <div class="per">Home (MO) · Last 60 days · Oct 6 to Dec 4, 2026</div>
+          <div class="stats">
+            <div class="s"><div class="n">40</div><div class="l">Leads</div></div>
+            <div class="s"><div class="n">32.5%</div><div class="l">Contact rate</div></div>
+            <div class="s"><div class="n">32.5%</div><div class="l">Quote rate</div></div>
+            <div class="s hl"><div class="n">$376</div><div class="l">CPA</div></div>
+          </div>
+          <div class="pills"><span>Key metrics</span><span>Performance by source</span><span>Conversion funnel</span><span>Recommendations</span></div>
+          <div class="open">Open report &rarr;</div>
+        </a>
+        <a class="rcard" id="r3" href="reports/ks-home-campaign-review.html">
+          <div class="top"><span class="ix">03</span><span class="tag blue" style="margin-top:0;">Current</span></div>
+          <h3>Home (KS) Campaign</h3>
+          <div class="per">Home (KS) · Sept 15 to Oct 5, 2026</div>
+          <div class="stats">
+            <div class="s"><div class="n">37</div><div class="l">Leads</div></div>
+            <div class="s"><div class="n">27.0%</div><div class="l">Contact rate</div></div>
+            <div class="s"><div class="n">24.3%</div><div class="l">Quote rate</div></div>
+            <div class="s hl"><div class="n">0</div><div class="l">Policies bound</div></div>
+          </div>
+          <div class="pills"><span>Key metrics</span><span>Performance by source</span><span>Conversion funnel</span><span>Recommendations</span></div>
+          <div class="open">Open report &rarr;</div>
+        </a>
+        <a class="rcard" id="r4" href="reports/inbound-call-performance.html">
+          <div class="top"><span class="ix">04</span><span class="tag blue" style="margin-top:0;">Current</span></div>
+          <h3>Inbound Call Performance</h3>
+          <div class="per">Inbound calls · Last 90 days · Sept 6 to Dec 4, 2026</div>
+          <div class="stats">
+            <div class="s"><div class="n">26</div><div class="l">Inbound calls</div></div>
+            <div class="s"><div class="n">69.2%</div><div class="l">Answer rate</div></div>
+            <div class="s"><div class="n">69.2%</div><div class="l">Quote rate</div></div>
+            <div class="s hl"><div class="n">5</div><div class="l">Policies bound</div></div>
+          </div>
+          <div class="pills"><span>Key metrics</span><span>Answer rate</span><span>Call outcomes</span><span>Calls and web leads</span><span>Recommendations</span></div>
+          <div class="open">Open report &rarr;</div>
+        </a>
+        <a class="rcard" id="r5" href="reports/home-campaign-performance-review.html">
+          <div class="top"><span class="ix">05</span></div>
           <h3>Home Campaign Performance Review</h3>
           <div class="per">MO &amp; KS Home · Sept 15 to Oct 13, 2026</div>
           <div class="stats">
