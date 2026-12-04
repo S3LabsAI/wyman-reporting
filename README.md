@@ -11,6 +11,7 @@ Static hosting for the Kristin Wyman Agency campaign reports, deployed on Vercel
 | `reports/mo-home-campaign-last-60-days.html` | Home (MO) Campaign, last 60 days (Oct 6 to Dec 4, 2026). |
 | `reports/ks-home-campaign-review.html` | Home (KS) Campaign, full run (Sept 15 to Oct 5, 2026). |
 | `reports/inbound-call-performance.html` | Inbound Call Performance, last 90 days (Sept 6 to Dec 4, 2026). |
+| `reports/age-range-performance.html` | Age Range Performance, campaign to date (Sept 15 to Dec 4, 2026), from Analytics grouped by age. |
 | `reports/home-campaign-performance-review.html` | Home Campaign Performance Review (Sept 15 – Oct 13, 2026), reviewed Nov 11, 2026. |
 | `vercel.json` | Vercel config: static site, no build step, caching and security headers. |
 | `.vercelignore` | Keeps repo metadata out of the deployment bundle. |
