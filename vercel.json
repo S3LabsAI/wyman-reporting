@@ -11,6 +11,16 @@
       "source": "/reports/campaign-overview-last-90-days",
       "destination": "/reports/campaign-overview-last-60-days",
       "permanent": false
+    },
+    {
+      "source": "/reports/ks-home-campaign-review",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/reports/home-campaign-performance-review",
+      "destination": "/",
+      "permanent": false
     }
   ],
   "headers": [
