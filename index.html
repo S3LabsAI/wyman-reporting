@@ -193,9 +193,9 @@ body{margin:0;}
 @media (max-width:560px){ .snaps .kgrid{grid-template-columns:minmax(0,1fr);} }
 @media print{ .snaps{grid-template-columns:repeat(2,minmax(0,1fr));} }
 
-/* Two report cards fill the row */
-.rgrid.two{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;}
-@media (max-width:760px){ .rgrid.two{grid-template-columns:minmax(0,1fr);} }
+/* Three report cards fill the row */
+.rgrid.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+@media (max-width:1180px){ .rgrid.three{grid-template-columns:minmax(0,1fr);} }
 </style>
 </head>
 <body>
@@ -223,7 +223,7 @@ body{margin:0;}
       <div class="f"><span class="l">Reporting period</span><span class="v">Last 60 days · Oct 24 to Dec 22, 2026<br>Last 30 days · Nov 23 to Dec 22, 2026</span></div>
       <div class="f"><span class="l">Lines</span><span class="v">Home · MO</span></div>
       <div class="f"><span class="l">Lead source</span><span class="v">GOAL branded campaigns</span></div>
-      <span class="badge">2 reports</span>
+      <span class="badge">3 reports</span>
     </div>
 
     <div class="snaps">
@@ -254,7 +254,7 @@ body{margin:0;}
 
 <section class="block" id="campaign">
 <div class="bhead"><span class="ix">03</span><div><h2>Reports</h2><p>Results over the last 60 days and the last 30 days</p></div></div>
-<div class="rgrid two">
+<div class="rgrid three">
 <a class="rc" href="reports/mo-home-campaign-last-60-days.html">
 <div class="rtop"><span class="badge">Home (MO)</span></div>
 <h3>Home (MO) Campaign</h3>
@@ -269,6 +269,14 @@ body{margin:0;}
 <p>Answer rate, call funnel, pickup speed, and recommendations.</p>
 <div class="sper">Last 60 days</div><div class="stats"><div class="st"><div class="n">13</div><div class="l">Calls</div></div><div class="st"><div class="n">85%</div><div class="l">Answered</div></div><div class="st hl"><div class="n">3</div><div class="l">Bound</div></div></div>
 <div class="sper">Last 30 days</div><div class="stats"><div class="st"><div class="n">11</div><div class="l">Calls</div></div><div class="st"><div class="n">91%</div><div class="l">Answered</div></div><div class="st hl"><div class="n">2</div><div class="l">Bound</div></div></div>
+<div class="go">Open report <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+</a>
+<a class="rc" href="reports/campaign-performance-by-demographics.html">
+<div class="rtop"><span class="badge">Demographics</span></div>
+<h3>Campaign Performance by Demographics</h3>
+<p>Contact rate, quote rate, customers bound, and CPA by age and gender.</p>
+<div class="sper">Last 60 days</div><div class="stats"><div class="st"><div class="n">80</div><div class="l">Leads</div></div><div class="st"><div class="n">26%</div><div class="l">Contacted</div></div><div class="st hl"><div class="n">3</div><div class="l">Bound</div></div></div>
+<div class="sper">Ages 70 to 79, last 60 days</div><div class="stats"><div class="st"><div class="n">37</div><div class="l">Leads</div></div><div class="st"><div class="n">38%</div><div class="l">Contacted</div></div><div class="st hl"><div class="n">2</div><div class="l">Bound</div></div></div>
 <div class="go">Open report <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
 </a>
 </div>
