@@ -6,6 +6,13 @@
   "outputDirectory": null,
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/reports/campaign-overview-last-90-days",
+      "destination": "/reports/campaign-overview-last-60-days",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

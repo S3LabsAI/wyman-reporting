@@ -6,12 +6,12 @@ Static hosting for the Kristin Wyman Agency campaign reports, deployed on Vercel
 
 | Path | Description |
 | --- | --- |
-| `index.html` | Reports hub for Kristin Wyman Insurance Agency. Served at the site root, with one card per report. |
-| `reports/campaign-overview-last-90-days.html` | Campaign Overview, MO & KS Home, last 90 days (Sept 6 to Dec 4, 2026). |
-| `reports/mo-home-campaign-last-60-days.html` | Home (MO) Campaign, last 60 days (Oct 6 to Dec 4, 2026). |
+| `index.html` | Reports hub for Kristin Wyman Insurance Agency. Served at the site root: 60 and 30 day snapshots, then one card per report. |
+| `reports/campaign-overview-last-60-days.html` | Campaign Overview, MO & KS Home, last 60 days (Oct 24 to Dec 22, 2026) and last 30 days (Nov 23 to Dec 22, 2026). The old `campaign-overview-last-90-days` link redirects here. |
+| `reports/mo-home-campaign-last-60-days.html` | Home (MO) Campaign, last 60 and 30 days. |
+| `reports/inbound-call-performance.html` | Inbound Call Performance, last 60 and 30 days. |
 | `reports/ks-home-campaign-review.html` | Home (KS) Campaign, full run (Sept 15 to Oct 5, 2026). |
-| `reports/inbound-call-performance.html` | Inbound Call Performance, last 90 days (Sept 6 to Dec 4, 2026). |
-| `reports/home-campaign-performance-review.html` | Home Campaign Performance Review (Sept 15 – Oct 13, 2026), reviewed Nov 11, 2026. |
+| `reports/home-campaign-performance-review.html` | Home Campaign Performance Review (Sept 15 to Oct 13, 2026), reviewed Nov 11, 2026. |
 | `vercel.json` | Vercel config: static site, no build step, caching and security headers. |
 | `.vercelignore` | Keeps repo metadata out of the deployment bundle. |
 
@@ -36,7 +36,7 @@ branches get preview URLs.
 ## Adding another report
 
 1. Drop the new HTML file in `reports/`, e.g. `reports/home-campaign-performance-review-2026-12.html`.
-2. Add a card for it to the `.rgrid` in `index.html`, move the "Current" tag to the new card, and update the "Latest review" and "Reports" values in the strip.
+2. Add a card for it to the matching section in `index.html`.
 3. Thanks to `cleanUrls`, it will be reachable at `/reports/<name>`.
 4. Commit and push. Vercel redeploys automatically.
 
