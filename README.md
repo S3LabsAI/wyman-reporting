@@ -7,7 +7,6 @@ Static hosting for the Kristin Wyman Agency campaign reports, deployed on Vercel
 | Path | Description |
 | --- | --- |
 | `index.html` | Reports hub for Kristin Wyman Insurance Agency. Served at the site root: 60 and 30 day snapshots, then one card per report. |
-| `reports/campaign-overview-last-60-days.html` | Campaign Overview, MO & KS Home, last 60 days (Oct 24 to Dec 22, 2026) and last 30 days (Nov 23 to Dec 22, 2026). The old `campaign-overview-last-90-days` link redirects here. |
 | `reports/mo-home-campaign-last-60-days.html` | Home (MO) Campaign, last 60 and 30 days. |
 | `reports/inbound-call-performance.html` | Inbound Call Performance, last 60 and 30 days. |
 | `vercel.json` | Vercel config: static site, no build step, caching and security headers. |
