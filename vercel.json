@@ -8,8 +8,13 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/reports/campaign-overview-last-60-days",
+      "destination": "/reports/mo-home-campaign-last-60-days",
+      "permanent": false
+    },
+    {
       "source": "/reports/campaign-overview-last-90-days",
-      "destination": "/reports/campaign-overview-last-60-days",
+      "destination": "/reports/mo-home-campaign-last-60-days",
       "permanent": false
     },
     {
